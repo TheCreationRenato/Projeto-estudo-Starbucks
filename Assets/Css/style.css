@@ -22,28 +22,49 @@ body{
     margin: 0;
     padding: 0;
 }
+
+.container-aside{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.781);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
 .container-menu-hero{
     background-color: #000000;
     height: 100vh;
     width: 250px;
-    display: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    
 
+}
+
+.menu-open{
+    display: flex;
+}
+
+.menu-close{
+    display: none;
 }
 
 .icon-x{
     color: #fff;
 }
 
-.close-aside {
-    display: flex;
-    justify-content: flex-end;
-    padding: 20px;
-}
+
 .close-aside svg {
-    width: 24px;
-    height: 24px;
+    width: 30px;
+    height: 30px;
     color: #ffffff;
     cursor: pointer;
+    margin-top: 0px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    padding: 5px;
 }
 
 .menu-hero ul{
@@ -90,6 +111,7 @@ body{
 .header .menu-mobile svg{
     width: 30px;
     height: 30px;
+    cursor: pointer;
 }
 .menu-mobile{
     width: 50%;

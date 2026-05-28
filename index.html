@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,18 +9,21 @@
 </head>
 <body>
     <section>
-        <aside class="container-menu-hero">
-            <div class="close-aside">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x">
-                    <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
-                </svg>
-            </div>
-            <nav class="menu-hero">
+        <div id="container-aside" class="container-aside menu-close">
+            <aside class="container-menu-hero">
+                 <nav class="menu-hero">
                 <ul>
                     <li><a href="#">Página interna</a></li>
                 </ul>
             </nav>
+            <div class="close-aside">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="close-aside" class="lucide lucide-x-icon lucide-x">
+                    <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+                </svg>
+            </div>
+           
         </aside>
+        </div>
 
     </section>
     <section class="body-page">
@@ -40,7 +43,7 @@
                             </svg>
                         </button>
                     </form>
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu lucide-menu-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" id="menu-icon" class="lucide lucide-menu lucide-menu-1">
                         <path d="M3 12h18M3 6h18M3 18h18"/>
                     </svg>
                 </div>
@@ -142,5 +145,7 @@
     <script>
     lucide.createIcons();
     </script>
+    <script src="/Assets/Js/script.js"></script>
+    
 </body>
 </html>
